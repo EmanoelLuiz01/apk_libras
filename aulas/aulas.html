@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aulas de Libras</title>
+  <link rel="stylesheet" href="aula.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Aulas de Libras</h1>
+    <h2>Aulas</h2>
+
+    <div class="aula-lista">
+      <div class="aula" data-aula="0">
+        <span>1 Aula: Cumprimentos</span>
+      </div>
+      <div class="aula" data-aula="1">
+        <span>2 Aula: Numeros cardinais e ordinais</span>
+      </div>
+      <div class="aula" data-aula="2">
+        <span>3 Aula: Ano, mes e dia da semana</span>
+      </div>
+      <div class="aula" data-aula="3">
+        <span>4 Aula: Datas comemorativas</span>
+      </div>
+      <div class="aula" data-aula="4">
+        <span>5 Aula: Documentos</span>
+      </div>
+      <div class="aula" data-aula="5">
+        <span>6 Aula: Adjetivo</span>
+      </div>
+      <div class="aula" data-aula="6">
+        <span>7 Aula: Verbos</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="modal">
+    <div class="modal-conteudo">
+      <button type="button" class="modal-close" id="modalClose">×</button>
+      <h2 id="modalTitulo">Aula</h2>
+      <ul class="palavras-list" id="listaPalavras"></ul>
+    </div>
+  </div>
+  <script src="../palavras.js" defer></script>
+  <script src="aulas.js" defer></script>
+</body>
+</html>
