@@ -80,11 +80,6 @@ const PALAVRAS = [
   {
     titulo: "Verbos",
     palavras: [
-  "Comer",
-  "Beber",
-  "Correr",
-  "Falar",
-  "Dormir",
   "Entender",
   "Entender não",
   "Querer",
