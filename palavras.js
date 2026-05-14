@@ -60,11 +60,25 @@ const PALAVRAS = [
   {
     titulo: "Documentos",
     palavras: [
-      "CPF",
-      "RG",
-      "Carteira de Motorista",
-      "Passaporte",
-      "Carteira de Trabalho"
+     "CPF",
+  "RG",
+  "Comprovante de residência",
+  "Certidão de casamento",
+  "Certidão de divórcio",
+  "Certidão óbito",
+  "Certidão de nascimento",
+  "Passaporte",
+  "Carteira de motorista",
+  "Cartão de vacina",
+  "Cartão do SUS",
+  "Cartão do banco",
+  "Carteira de trabalho",
+  "Contrato de trabalho",
+  "Contracheque",
+  "Carteira reservista",
+  "Carteira de estudante",
+  "Ingresso",
+  "Boleto"
     ]
   },
   {
